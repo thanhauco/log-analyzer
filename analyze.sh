@@ -1,3 +1,7 @@
 #!/bin/bash
-chmod +x $0
-echo "Log Analyzer"
+FILE=$1
+if [ -z "$FILE" ]; then
+  echo "Usage: $0 <file>"
+  exit 1
+fi
+echo "Analyzing $FILE"
