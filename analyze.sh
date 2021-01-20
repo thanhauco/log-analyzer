@@ -1,9 +1,9 @@
 #!/bin/bash
 FILE=$1
 # ... checks ...
-LINES=$(wc -l < "$FILE")
-echo "Total lines: $LINES"
-ERRORS=$(grep -c "ERROR" "$FILE")
-echo "Errors: $ERRORS"
-WARNS=$(grep -c "WARN" "$FILE")
-echo "Warnings: $WARNS"
+REPORT="report.txt"
+echo "Analysis Report" > $REPORT
+echo "Total lines: $(wc -l < "$FILE")" >> $REPORT
+echo "Errors: $(grep -c "ERROR" "$FILE")" >> $REPORT
+echo "Warnings: $(grep -c "WARN" "$FILE")" >> $REPORT
+echo "Report generated at $REPORT"
