@@ -3,5 +3,7 @@ FILE=$1
 # ... checks ...
 # ... analysis ...
 mkdir -p archive
-mv "$FILE" archive/$(basename "$FILE")_$(date +%Y%m%d)
-echo "Archived $FILE"
+TARGET=archive/$(basename "$FILE")_$(date +%Y%m%d)
+mv "$FILE" $TARGET
+gzip $TARGET
+echo "Archived and compressed $FILE"
