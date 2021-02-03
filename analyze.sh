@@ -1,9 +1,6 @@
 #!/bin/bash
-FILE=$1
-# ... checks ...
-# ... analysis ...
-mkdir -p archive
-TARGET=archive/$(basename "$FILE")_$(date +%Y%m%d)
-mv "$FILE" $TARGET
-gzip $TARGET
-echo "Archived and compressed $FILE"
+if [ "$1" == "-h" ]; then
+  echo "Usage: $0 <file>"
+  exit 0
+fi
+# ... rest ...
