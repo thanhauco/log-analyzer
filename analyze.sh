@@ -1,6 +1,5 @@
 #!/bin/bash
-if ! command -v jq &> /dev/null; then
-    echo "jq could not be found"
-    exit 1
-fi
-# ... rest
+FILE=$1
+# ... checks
+grep "^{" "$FILE" | jq '.' > json_dump.json
+echo "Parsed JSON logs"
