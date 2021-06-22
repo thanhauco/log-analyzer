@@ -1,2 +1,2 @@
 #!/bin/bash
-find . -name "*.log" | xargs grep "ERROR"
+find . -type f -name "*.log" -mtime +7 -delete
