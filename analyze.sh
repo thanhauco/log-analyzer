@@ -1,2 +1,2 @@
 #!/bin/bash
-find . -type f -name "*.log" -mtime +7 -delete
+locate app.log
