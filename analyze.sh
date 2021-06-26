@@ -1,2 +1,2 @@
 #!/bin/bash
-locate app.log
+rg "ERROR" .
