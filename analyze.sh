@@ -1,2 +1,2 @@
 #!/bin/bash
-rg "ERROR" .
+fd "app.log"
