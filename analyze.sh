@@ -1,2 +1,2 @@
 #!/bin/bash
-bat app.log
+exa -l
