@@ -1,2 +1,2 @@
 #!/bin/bash
-fd "app.log"
+bat app.log
