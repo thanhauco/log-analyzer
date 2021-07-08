@@ -1,2 +1,2 @@
 #!/bin/bash
-htop
+iotop
