@@ -1,0 +1,1 @@
+function mean(sum, count) { return sum / count }
